@@ -6,6 +6,8 @@ In this case study I created a website that shows you the current prices of Bitc
 
 Initializing
 
+You can find the full code on the "master" branch. This one only contains the readme file
+
 Fork or clone the repo using "git clone https://github.com/Jid3/API-Test.git"
 
 Open a terminal and cd into the file.
