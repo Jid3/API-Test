@@ -1,0 +1,106 @@
+/* Global layout */
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  background: radial-gradient(1200px 800px at 50% -10%, rgba(255, 170, 0, 0.18), rgba(0,0,0,0)) ,
+              linear-gradient(180deg, #0a0a0a 0%, #000000 35%, #0a0a0a 100%);
+  color: #ffffff;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header area */
+h1 {
+  margin: 32px 16px 8px;
+  text-align: center;
+  font-family: 'Titan One', cursive;
+  font-size: clamp(36px, 5vw, 64px);
+  letter-spacing: 1px;
+  line-height: 1.1;
+  background: linear-gradient(90deg, #ffbb33, #ff8800, #ffd27a);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+h2.page-subtitle {
+  margin: 0 16px 24px;
+  text-align: center;
+  font-family: 'Titan One', cursive;
+  font-size: clamp(18px, 2.4vw, 28px);
+  color: #ffffff;
+  opacity: 0.95;
+}
+
+/* Pricing section */
+.price-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding: 24px 16px 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+  min-height: 50vh; /* middle of page visually */
+}
+
+.price-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.price-item {
+  width: 100%;
+  max-width: 460px;
+  border: 2px solid #d4af37; /* gold */
+  border-radius: 14px;
+  padding: 20px 20px;
+  background: linear-gradient(180deg, rgba(255, 191, 73, 0.06) 0%, rgba(255, 191, 73, 0.02) 100%);
+  box-shadow: 0 10px 30px rgba(212, 175, 55, 0.12), inset 0 0 15px rgba(212, 175, 55, 0.08);
+}
+
+.price-item h2 {
+  margin: 0 0 12px;
+  font-family: 'Titan One', cursive;
+  font-size: 26px;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+}
+
+.price-item p {
+  margin: 8px 0;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.price-item p strong {
+  color: #ffbb33;
+}
+
+/* Footer spacing */
+footer {
+  margin-top: auto;
+  padding: 24px 16px;
+  text-align: center;
+  color: #cccccc;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .price-section {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+

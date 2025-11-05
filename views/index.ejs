@@ -1,0 +1,38 @@
+<%- include('partials/header.ejs') %>
+
+<h1>$BITCOIN & $ETHEREUM</h1>
+<h2 class="page-subtitle">Prices & Status Indicator</h2>
+
+
+<section class="price-section">
+
+<div class="price-container">
+    <div class="price-item BTC">
+        <h2>$BITCOIN</h2>
+        <% if (btc) { %>
+            <p><strong>Symbol:</strong> <%= btc.symbol %></p>
+            <p><strong>Price (24h):</strong> <%= btc.price %></p>
+            <p><strong>Volume (24h):</strong> <%= btc.volume %></p>
+        <% } else { %>
+            <p>Data unavailable.</p>
+        <% } %>
+    </div>
+    
+</div>
+
+<div class="price-container">
+    <div class="price-item ETH">
+    <h2>$ETHEREUM</h2>
+    <% if (eth) { %>
+        <p><strong>Symbol:</strong> <%= eth.symbol %></p>
+        <p><strong>Price(24h):</strong> <%= eth.price %></p>
+        <p><strong>Volume(24h):</strong> <%= eth.volume %></p>
+    <% } else { %>
+        <p>Data unavailable.</p>
+    <% } %>
+    </div>
+</div>
+
+</section>
+
+<%- include('partials/footer.ejs') %>
